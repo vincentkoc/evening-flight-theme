@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wallpapers>
+  <wallpaper deleted="false">
+    <name>Evening Flight</name>
+    <filename>@DAY@</filename>
+    <filename-dark>@NIGHT@</filename-dark>
+    <options>zoom</options>
+    <shade_type>solid</shade_type>
+    <pcolor>#192445</pcolor>
+    <scolor>#0c142a</scolor>
+  </wallpaper>
+</wallpapers>
