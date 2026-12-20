@@ -1,0 +1,32 @@
+:root {
+  --ef-accent: #ffce85;
+  --ef-selection: #324677;
+  --ef-muted: #9daeda;
+  --ef-splash-accent: #ffce85;
+  --ef-splash-background: #0c142a;
+  --ef-splash-foreground: #dbe5fc;
+  --ef-background: #121f40;
+  --ef-dark-background: #0c142a;
+  --ef-darker-background: #080f24;
+  --ef-lighter-background: #20345d;
+  --ef-foreground: #dbe5fc;
+  --ef-dark-foreground: #a6b4db;
+  --ef-light-foreground: #dbe4ff;
+  --ef-bright-foreground: #f7f3ff;
+  --ef-active-border-color: #ffce85;
+  --ef-active-tab-background: #ffce85;
+  --ef-red: #f18f90;
+  --ef-yellow: #ffce85;
+  --ef-orange: #eeac83;
+  --ef-green: #8fcabe;
+  --ef-cyan: #8bcdeb;
+  --ef-blue: #93b6ff;
+  --ef-magenta: #bba9f4;
+  --ef-brown: #d2a383;
+  --ef-bright-red: #ffa7a2;
+  --ef-bright-yellow: #ffe4b6;
+  --ef-bright-green: #b5e4c8;
+  --ef-bright-cyan: #a6eaff;
+  --ef-bright-blue: #b5ccff;
+  --ef-bright-magenta: #d9c5ff;
+}

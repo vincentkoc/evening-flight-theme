@@ -1,0 +1,23 @@
+{
+  "black": "#121f40",
+  "red": "#f18f90",
+  "green": "#8fcabe",
+  "yellow": "#ffce85",
+  "blue": "#93b6ff",
+  "purple": "#bba9f4",
+  "cyan": "#8bcdeb",
+  "white": "#dbe5fc",
+  "brightBlack": "#9daeda",
+  "brightRed": "#ffa7a2",
+  "brightGreen": "#b5e4c8",
+  "brightYellow": "#ffe4b6",
+  "brightBlue": "#b5ccff",
+  "brightPurple": "#d9c5ff",
+  "brightCyan": "#a6eaff",
+  "brightWhite": "#f7f3ff",
+  "name": "Evening Flight Night",
+  "background": "#121f40",
+  "foreground": "#dbe5fc",
+  "cursorColor": "#ffce85",
+  "selectionBackground": "#324677"
+}

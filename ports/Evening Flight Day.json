@@ -1,0 +1,23 @@
+{
+  "black": "#202b53",
+  "red": "#ff9074",
+  "green": "#a5c6a9",
+  "yellow": "#f6d0a0",
+  "blue": "#aac2f3",
+  "purple": "#d2b1cd",
+  "cyan": "#9ac9cb",
+  "white": "#f5e6da",
+  "brightBlack": "#aeacc9",
+  "brightRed": "#ffb298",
+  "brightGreen": "#c7dcac",
+  "brightYellow": "#ffe2ae",
+  "brightBlue": "#c7d7f8",
+  "brightPurple": "#eed0d9",
+  "brightCyan": "#c1e0dc",
+  "brightWhite": "#fff2da",
+  "name": "Evening Flight Day",
+  "background": "#202b53",
+  "foreground": "#f5e6da",
+  "cursorColor": "#f6d0a0",
+  "selectionBackground": "#454c80"
+}
