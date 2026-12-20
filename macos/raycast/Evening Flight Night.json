@@ -1,0 +1,21 @@
+{
+  "author": "vincentkoc",
+  "authorUsername": "vincentkoc",
+  "version": "1",
+  "name": "Evening Flight Night",
+  "appearance": "dark",
+  "colors": {
+    "background": "#121F40",
+    "backgroundSecondary": "#0C142A",
+    "text": "#DBE5FC",
+    "selection": "#324677",
+    "loader": "#FFCE85",
+    "red": "#F18F90",
+    "orange": "#EEAC83",
+    "yellow": "#FFCE85",
+    "green": "#8FCABE",
+    "blue": "#93B6FF",
+    "purple": "#BBA9F4",
+    "magenta": "#D9C5FF"
+  }
+}

@@ -1,0 +1,1 @@
+raycast://theme?author=vincentkoc&authorUsername=vincentkoc&version=1&name=Evening%20Flight%20Night&appearance=dark&colors=%23121F40,%230C142A,%23DBE5FC,%23324677,%23FFCE85,%23F18F90,%23EEAC83,%23FFCE85,%238FCABE,%2393B6FF,%23BBA9F4,%23D9C5FF

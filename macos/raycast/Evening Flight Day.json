@@ -1,0 +1,21 @@
+{
+  "author": "vincentkoc",
+  "authorUsername": "vincentkoc",
+  "version": "1",
+  "name": "Evening Flight Day",
+  "appearance": "dark",
+  "colors": {
+    "background": "#202B53",
+    "backgroundSecondary": "#192445",
+    "text": "#F5E6DA",
+    "selection": "#454C80",
+    "loader": "#F6D0A0",
+    "red": "#FF9074",
+    "orange": "#F29A71",
+    "yellow": "#F6D0A0",
+    "green": "#A5C6A9",
+    "blue": "#AAC2F3",
+    "purple": "#D2B1CD",
+    "magenta": "#EED0D9"
+  }
+}

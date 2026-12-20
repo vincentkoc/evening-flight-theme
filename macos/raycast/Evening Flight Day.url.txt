@@ -1,0 +1,1 @@
+raycast://theme?author=vincentkoc&authorUsername=vincentkoc&version=1&name=Evening%20Flight%20Day&appearance=dark&colors=%23202B53,%23192445,%23F5E6DA,%23454C80,%23F6D0A0,%23FF9074,%23F29A71,%23F6D0A0,%23A5C6A9,%23AAC2F3,%23D2B1CD,%23EED0D9
