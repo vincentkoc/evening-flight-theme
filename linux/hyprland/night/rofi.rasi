@@ -1,0 +1,55 @@
+* {
+    font: "Sans 12";
+    background-color: transparent;
+    text-color: #dbe5fc;
+}
+window {
+    width: 42%;
+    background-color: #0c142a;
+    border: 2px;
+    border-color: #ffce85;
+    border-radius: 14px;
+    padding: 20px;
+}
+mainbox {
+    children: [ inputbar, message, listview ];
+    spacing: 12px;
+}
+inputbar {
+    children: [ prompt, entry ];
+    spacing: 12px;
+    padding: 12px;
+    background-color: #121f40;
+    border-radius: 8px;
+}
+prompt { text-color: #ffce85; }
+entry {
+    placeholder: "Search…";
+    placeholder-color: #9daeda;
+}
+listview {
+    lines: 8;
+    columns: 1;
+    spacing: 4px;
+    scrollbar: false;
+}
+element {
+    children: [ element-icon, element-text ];
+    padding: 8px 12px;
+    spacing: 10px;
+    border-radius: 8px;
+}
+element-icon, element-text {
+    text-color: inherit;
+    vertical-align: 0.5;
+}
+element.normal.active, element.alternate.active { text-color: #8bcdeb; }
+element.normal.urgent, element.alternate.urgent { text-color: #f18f90; }
+element.selected.normal, element.selected.active {
+    background-color: #324677;
+    text-color: #ffce85;
+}
+element.selected.urgent {
+    background-color: #f18f90;
+    text-color: #0c142a;
+}
