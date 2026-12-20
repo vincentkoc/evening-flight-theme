@@ -1,0 +1,49 @@
+@define-color sky #192445;
+@define-color field #202b53;
+@define-color ink #f5e6da;
+@define-color horizon #f6d0a0;
+@define-color distant #aeacc9;
+@define-color kite #ff9074;
+@define-color highlight #454c80;
+
+window#waybar, tooltip {
+  font-family: sans-serif;
+  font-size: 14px;
+  background: @sky;
+  color: @ink;
+}
+window#waybar { border-bottom: 1px solid @highlight; }
+tooltip { border: 1px solid @horizon; border-radius: 8px; }
+tooltip label { color: @ink; padding: 4px; }
+
+#workspaces button {
+  background: transparent;
+  color: @distant;
+  border: none;
+  border-radius: 8px;
+  margin: 4px 2px;
+  padding: 0 9px;
+  box-shadow: none;
+  text-shadow: none;
+}
+#workspaces button:hover { background: @highlight; color: @ink; }
+#workspaces button.active, #workspaces button.focused {
+  background: @horizon;
+  color: @sky;
+  font-weight: bold;
+}
+#workspaces button.urgent { background: @kite; color: @sky; }
+
+#window, #tray, #language, #cpu, #memory, #network, #battery, #pulseaudio,
+#wireplumber, #backlight, #clock { padding: 0 10px; }
+#clock {
+  background: @field;
+  color: @horizon;
+  font-weight: bold;
+  border-radius: 8px;
+  margin: 4px;
+}
+#pulseaudio.muted, #wireplumber.muted { color: @distant; }
+#battery.charging { color: #a5c6a9; }
+#battery.warning { color: #f29a71; }
+#battery.critical, #network.disconnected { color: @kite; }
