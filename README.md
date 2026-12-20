@@ -1,8 +1,18 @@
 # Evening Flight
 
-One red kite, two skies. An animated Omarchy Quattro pair with original 4K wallpapers, iPhone and iPhone Duo compositions, and matching terminal palettes.
+One red kite, two skies. Painted desktops for Omarchy, macOS and Linux, with matching editor, terminal and phone themes.
 
-[Day · 4K PNG](backgrounds/1-evening-flight.png) · [Night · 4K JPEG](night/backgrounds/1-west-lake.jpg) · [iOS](ios/) · [Terminal palettes](ports/) · [Install both](#install-both)
+[Day · 4K PNG](backgrounds/1-evening-flight.png) · [Night · 4K JPEG](night/backgrounds/1-west-lake.jpg) · [iOS](ios/) · [Terminal palettes](ports/) · [Install both Omarchy themes](#install-both)
+
+## Choose a desktop
+
+- **[macOS](macos/)** — appearance-aware 4K and MacBook wallpapers, Xcode and Raycast.
+- **[Linux](linux/)** — paired GNOME and KDE Plasma backgrounds, Plasma colours and standalone Waybar, Rofi, Mako and Hyprlock styles.
+- **[Omarchy](#install-both)** — animated 4K desktops with native shell palettes. The root installer is only for Omarchy.
+- **[Editors](editors/)** — Zed, VS Code/Cursor, Neovim and Base24.
+- **[Two displays](panorama/)** — 7680 × 2160 panoramas and matched left and right 4K panels.
+
+[![Day and Night across two monitors, with a simulated bezel](panorama/preview.jpg)](panorama/)
 
 ## Day · Evening Flight II
 
