@@ -1,0 +1,27 @@
+{
+  "name": "evening-flight",
+  "displayName": "Evening Flight",
+  "description": "Two dark themes: indigo and apricot by day, lake blue and gold by night.",
+  "version": "1.0.0",
+  "publisher": "vincentkoc",
+  "engines": {
+    "vscode": "^1.75.0"
+  },
+  "categories": [
+    "Themes"
+  ],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Evening Flight Day",
+        "uiTheme": "vs-dark",
+        "path": "./themes/evening-flight-day.json"
+      },
+      {
+        "label": "Evening Flight Night",
+        "uiTheme": "vs-dark",
+        "path": "./themes/evening-flight-night.json"
+      }
+    ]
+  }
+}
