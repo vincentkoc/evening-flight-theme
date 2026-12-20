@@ -1,0 +1,8 @@
+{
+  "KPlugin": {
+    "Id": "EveningFlight",
+    "Name": "Evening Flight",
+    "Description": "Evening Flight II by day, West Lake by night",
+    "Authors": [{ "Name": "Vincent Koc" }]
+  }
+}
