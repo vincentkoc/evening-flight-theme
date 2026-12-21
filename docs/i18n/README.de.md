@@ -27,7 +27,7 @@ Für ein statisches Hintergrundbild öffnest du die gewünschte Datei und wähls
 
 Die Abendsonne lässt die Wolken aufleuchten, während Mauersegler über das Feld fliegen. Im Terminal steht cremefarbene Schrift auf dunklem Indigo. Markierungen sind apricotfarben. [Updraft](../../backgrounds/2-updraft.webp) und [Blue Hour](../../backgrounds/3-blue-hour.webp) gibt es nur als Standbilder.
 
-![Desktop-Entwurf für Day mit einer Shell in Apricot und Indigo](../../preview.png)
+![Neovim und Foot vor dem Day-Hintergrund mit einem roten Drachen über einem Feld](../../preview.png)
 
 ## Nacht · West Lake, Hangzhou
 
@@ -35,7 +35,7 @@ Der Drachen fliegt in die andere Richtung. Weidenzweige wiegen sich über dem Sp
 
 ![Desktop-Entwurf für Night mit einer Shell in Gold und Blau](../../night/preview.png)
 
-Beide Farbpaletten sind dunkel. Die beiden Desktop-Vorschauen sind Entwürfe, keine Screenshots.
+Beide Farbpaletten sind dunkel. Day zeigt das installierte Omarchy-Theme in einer Sway-Sitzung ohne Bildschirm. Night ist ein Entwurf.
 
 ## Beide Themes installieren
 

@@ -27,7 +27,7 @@ Pour utiliser un fond d’écran fixe, ouvrez le fichier et sélectionnez **Down
 
 Le soleil de fin de journée éclaire les nuages tandis que les martinets survolent le champ. Dans le terminal, le texte crème se détache sur un fond indigo foncé et la sélection se teinte d’abricot. [Updraft](../../backgrounds/2-updraft.webp) et [Blue Hour](../../backgrounds/3-blue-hour.webp) ne sont disponibles qu’en images fixes.
 
-![Maquette du bureau avec le thème Jour et un shell aux tons abricot et indigo](../../preview.png)
+![Neovim et Foot sur le fond d’écran Jour, avec un cerf-volant rouge au-dessus d’un champ](../../preview.png)
 
 ## Nuit · West Lake, Hangzhou
 
@@ -35,7 +35,7 @@ Le cerf-volant vole dans l’autre sens. Les branches des saules oscillent au-de
 
 ![Maquette du bureau avec le thème Nuit et un shell aux tons dorés et bleus](../../night/preview.png)
 
-Les deux palettes sont sombres. Les deux aperçus du bureau sont des maquettes, pas des captures d’écran.
+Les deux palettes sont sombres. La capture de Jour montre le thème Omarchy installé dans une session Sway sans écran physique. L’aperçu de Nuit est une maquette.
 
 ## Installer les deux thèmes
 

@@ -27,7 +27,7 @@ For a still wallpaper, open a file and choose **Download raw file**. No installe
 
 Late sun catches the clouds as swifts cross the field. The terminal pairs cream text with dark indigo and apricot selections. [Updraft](backgrounds/2-updraft.webp) and [Blue Hour](backgrounds/3-blue-hour.webp) are stills only.
 
-![Day desktop mockup with an apricot and indigo shell](preview.png)
+![Neovim and Foot over the Day wallpaper, with a red kite above a field](preview.png)
 
 ## Night · West Lake, Hangzhou
 
@@ -35,7 +35,7 @@ The kite flies the other way. Willow branches sway above the pagoda’s reflecti
 
 ![Night desktop mockup with a gold and blue shell](night/preview.png)
 
-Both palettes are dark. The two desktop previews are mockups, not screenshots.
+Both palettes are dark. Day shows the installed Omarchy theme in a headless Sway session. Night is a mockup.
 
 ## Install both
 
