@@ -27,7 +27,7 @@
 
 夕阳映亮云层，雨燕掠过田野。终端以深靛蓝为底，配上奶油色文字，选区用杏色突出显示。[Updraft](../../backgrounds/2-updraft.webp) 和 [Blue Hour](../../backgrounds/3-blue-hour.webp) 仅提供静态壁纸。
 
-![日间桌面效果图，Shell 采用杏色和靛蓝色](../../preview.png)
+![日间壁纸上，红色风筝飞过田野，前景是 Neovim 和 Foot 窗口](../../preview.png)
 
 ## 夜间 · West Lake, Hangzhou
 
@@ -35,7 +35,7 @@
 
 ![夜间桌面效果图，Shell 采用金色和蓝色](../../night/preview.png)
 
-两款主题都采用深色配色。两张桌面预览均为效果图，并非实际截图。
+两款主题都采用深色配色。日间预览是安装 Omarchy 主题后在无显示器的 Sway 会话中截取的画面，夜间预览则是效果图。
 
 ## 同时安装两款主题
 

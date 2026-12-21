@@ -27,7 +27,7 @@ Para usar un fondo estático, abre el archivo y selecciona **Download raw file**
 
 El sol de la tarde ilumina las nubes mientras los vencejos cruzan el campo. La terminal combina texto de color crema sobre un fondo índigo oscuro con selecciones de color albaricoque. [Updraft](../../backgrounds/2-updraft.webp) y [Blue Hour](../../backgrounds/3-blue-hour.webp) solo están disponibles como imágenes estáticas.
 
-![Maqueta del escritorio de Día con la shell en tonos albaricoque e índigo](../../preview.png)
+![Neovim y Foot sobre el fondo de Día, con una cometa roja sobre un campo](../../preview.png)
 
 ## Noche · West Lake, Hangzhou
 
@@ -35,7 +35,7 @@ La cometa vuela en sentido contrario. Las ramas de los sauces se mecen sobre el 
 
 ![Maqueta del escritorio de Noche con la shell en dorado y azul](../../night/preview.png)
 
-Ambas paletas son oscuras. Las dos vistas previas del escritorio son maquetas, no capturas de pantalla.
+Ambas paletas son oscuras. La captura de Día muestra el tema de Omarchy instalado en una sesión de Sway sin monitor. La imagen de Noche es una maqueta.
 
 ## Instalar ambos temas
 

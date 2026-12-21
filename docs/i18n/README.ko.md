@@ -27,7 +27,7 @@
 
 저녁 햇살이 구름을 물들이고 칼새들이 들판을 가로지릅니다. 터미널은 짙은 남색 바탕에 크림색 글자를 쓰고 선택 영역은 살구색으로 표시합니다. [Updraft](../../backgrounds/2-updraft.webp)와 [Blue Hour](../../backgrounds/3-blue-hour.webp)는 정지 이미지로만 제공됩니다.
 
-![살구색과 남색을 조합한 셸이 보이는 Day 데스크톱 시안](../../preview.png)
+![들판 위로 빨간 연이 떠 있는 Day 배경화면과 그 앞에 열린 Neovim과 Foot](../../preview.png)
 
 ## 밤 · West Lake, Hangzhou
 
@@ -35,7 +35,7 @@
 
 ![금색과 파란색을 조합한 셸이 보이는 Night 데스크톱 시안](../../night/preview.png)
 
-두 팔레트 모두 어두운 색조입니다. 두 데스크톱 미리보기는 실제 화면을 캡처한 것이 아니라 시안입니다.
+두 팔레트 모두 어두운 색조입니다. Day는 Omarchy 테마를 설치한 뒤 헤드리스 Sway 세션에서 캡처한 화면입니다. Night는 시안입니다.
 
 ## 두 테마 함께 설치하기
 
